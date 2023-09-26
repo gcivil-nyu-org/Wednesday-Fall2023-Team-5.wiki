@@ -13,4 +13,14 @@ Users can register on our website by providing an .edu email and password. They 
 * As a user, I want to submit supporting documentation to verify my student or alumni status for the sake of safety
 * As a user, I want to be able to set, edit and update my default filter preferences on my account profile.
 
+## User Trip Management
+Users can upload information regarding their upcoming trip, ie. Days, destination. They can also review uploaded information and can edit them if necessary. Users can opt in/out to be matched for a trip
+
+* As a user, I want to be able to create a trip for a given destination, mention the dates I want to travel within, type of travel
+* As a user, I want to be able to set my matching preferences for each trip that I go on
+* Beyond that, I want to be able to opt in and out of the match pool
+* As a user, I want to be able to get event suggestions
+* As a user, I want to be able to create custom events for impromptu hangs and whatnot (MLP)
+
+
 
