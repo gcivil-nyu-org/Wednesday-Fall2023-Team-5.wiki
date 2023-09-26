@@ -2,6 +2,11 @@
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/NrtW7qk/High-Level-Analysis-Context-Diagram.jpg" alt="High-Level-Analysis-Context-Diagram" border="0" /></a>
 
+# User Personas
+## User
+In our application, users are travelers who use SoloConnect to find one another. They use our platform to enter a destination and match with others who are traveling to the same destination on the same dates. Users will be able to create an account with a .edu email address. They will be able to set and alter their profile, set default match pool filters, and adjust their match pool filters for each trip they take. Beyond this, users will be able to direct-message matches, manage their match list, and opt in and out of appearing in the match pool. Users will also have the ability to create group chats (MLP) and indicate their interest in local events, thus pairing them with others who have indicated the same.
+## Administrators
+SoloConnect's administrators will have privileges beyond those of users. Their primary role will allow them to perform manual overrides for many of the user features, thus allowing them to act as support and moderation of the app. They will be able to perform manual authentication for users, update and delete profiles that violate ToS, and manually alter events at a certain destination. Though much of the functionality of the Admin user persona will start off manually, the eventual goal is to automate the verification and moderation processes that this user type will conduct.
 # Epics
 ## User Account Management
 Users can register on our website by providing an .edu email and password. They can reset their accounts if they forget their password. They can log in to our website with the accounts they created. They can also edit their profile and set their filter preferences
