@@ -22,5 +22,14 @@ Users can upload information regarding their upcoming trip, ie. Days, destinatio
 * As a user, I want to be able to get event suggestions
 * As a user, I want to be able to create custom events for impromptu hangs and whatnot (MLP)
 
+## User Matching
+Users should be able to view an ordered list of potential matches based on their filter preferences. Users should then be able to send a matching request to anyone in the potential matches list. Users should be able to match/unmatch with other users at any point.
+
+As a user, I want to be able to see an ordered list of possible matches
+As a user, I want to be able to send a matching request to a user.
+As a user, I want to be able to unmatch with a user I've already matched with.
+As a user, I want to be able to see pending matching requests.
+As a user, I want to be able to either match or decline a pending match request
+
 
 
