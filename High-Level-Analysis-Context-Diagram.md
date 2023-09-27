@@ -30,17 +30,17 @@ Users can upload information regarding their upcoming trip, ie. Days, destinatio
 ## User Matching
 Users should be able to view an ordered list of potential matches based on their filter preferences. Users should then be able to send a matching request to anyone in the potential matches list. Users should be able to match/unmatch with other users at any point.
 
-As a user, I want to be able to see an ordered list of possible matches
-As a user, I want to be able to send a matching request to a user.
-As a user, I want to be able to unmatch with a user I've already matched with.
-As a user, I want to be able to see pending matching requests.
-As a user, I want to be able to either match or decline a pending match request
+* As a user, I want to be able to see an ordered list of possible matches
+* As a user, I want to be able to send a matching request to a user.
+* As a user, I want to be able to unmatch with a user I've already matched with.
+* As a user, I want to be able to see pending matching requests.
+* As a user, I want to be able to either match or decline a pending match request
 
 ## User Authentication - Administration
 Administrators should to be able to manually verify a user’s uploaded id. They should also be able to enable an account reset should a user ask for it.
 
-As an administrator, I want to verify a user’s profile based on their .edu email and manually uploaded student id
-As an administrator, I want to enable the option to reset account through email verification
+* As an administrator, I want to verify a user’s profile based on their .edu email and manually uploaded student id
+* As an administrator, I want to enable the option to reset account through email verification
 
 ## User Management - Administration
 Administrators should have the ability to manage a user’s profile, trip itineraries, matching preferences and moderate conversations. Administrators should have the ability to override/ restrict a user’s account if they see fit
@@ -51,4 +51,10 @@ Administrators should have the ability to manage a user’s profile, trip itiner
 * As an administrator, I want to be able to update/modify the matching preferences set by a user (in case manual override is required)
 * As an administrator, I want to be able to unmatch users for a specific account (in case manual override is required)
 * As an administrator, I want to be able to moderate conversations between users
+
+## Event & Destination Management - Administration
+Administrators should be able to curate destinations and events happening in a particular location.
+
+* As an administrator, I want to be able to create/update/delete destinations manually
+* As an administrator, I want to be able to create/update/delete an event at a particular destination
 
