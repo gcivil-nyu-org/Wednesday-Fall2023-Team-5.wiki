@@ -42,7 +42,7 @@ Administrators should to be able to manually verify a user’s uploaded id. They
 As an administrator, I want to verify a user’s profile based on their .edu email and manually uploaded student id
 As an administrator, I want to enable the option to reset account through email verification
 
-## Event and Destination Management - Administration
+## User Management - Administration
 Administrators should have the ability to manage a user’s profile, trip itineraries, matching preferences and moderate conversations. Administrators should have the ability to override/ restrict a user’s account if they see fit
 
 As an administrator, I want to be able to edit or update a user’s profile and preferences
