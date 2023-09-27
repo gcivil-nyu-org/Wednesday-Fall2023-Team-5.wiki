@@ -45,10 +45,10 @@ As an administrator, I want to enable the option to reset account through email 
 ## User Management - Administration
 Administrators should have the ability to manage a user’s profile, trip itineraries, matching preferences and moderate conversations. Administrators should have the ability to override/ restrict a user’s account if they see fit
 
-As an administrator, I want to be able to edit or update a user’s profile and preferences
-As an administrator, I want to be able to delete a user’s profile
-As an administrator, I want to be able edit/update trip details created by a user (in case manual override is required)
-As an administrator, I want to be able to update/modify the matching preferences set by a user (in case manual override is required)
-As an administrator, I want to be able to unmatch users for a specific account (in case manual override is required)
-As an administrator, I want to be able to moderate conversations between users
+* As an administrator, I want to be able to edit or update a user’s profile and preferences
+* As an administrator, I want to be able to delete a user’s profile
+* As an administrator, I want to be able edit/update trip details created by a user (in case manual override is required)
+* As an administrator, I want to be able to update/modify the matching preferences set by a user (in case manual override is required)
+* As an administrator, I want to be able to unmatch users for a specific account (in case manual override is required)
+* As an administrator, I want to be able to moderate conversations between users
 
